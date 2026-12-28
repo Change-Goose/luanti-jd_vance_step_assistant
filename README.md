@@ -14,7 +14,7 @@ Parts of init.lua is made by Ai
 URL to this on ContentDB
 https://content.luanti.org/packages/Change-Goose/jd_vance_step_assistant/
 
-# File Structur(for self Building)
+# File Structur
 ~/.minetest/mods/jd_vance_step_assistant or ~/.luanti/mods/jd_vance_step_assistant
 init.lua
 LICENSE.txt
