@@ -15,12 +15,12 @@ URL to this on ContentDB
 https://content.luanti.org/packages/Change-Goose/jd_vance_step_assistant/
 
 ## File Structur
-### ~/.minetest/mods/jd_vance_step_assistant or ~/.luanti/mods/jd_vance_step_assistant
-### ├── init.lua
-### ├── LICENSE.txt
-### ├── mod.conf
-### └── sounds
-###     └── jd_vance_step_assistant_audio.ogg
+~/.minetest/mods/jd_vance_step_assistant or ~/.luanti/mods/jd_vance_step_assistant
+├── init.lua
+├── LICENSE.txt
+├── mod.conf
+└── sounds
+    └── jd_vance_step_assistant_audio.ogg
 
 ## Using of Ai
 In Parts of the init.lua Claude Sonnet 5.6 on High from Antropic was Used!
