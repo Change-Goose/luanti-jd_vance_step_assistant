@@ -15,7 +15,8 @@ URL to this on ContentDB
 https://content.luanti.org/packages/Change-Goose/jd_vance_step_assistant/
 
 #File Structur(for self Building)
-~/.minetest/mods/jd_vance_step_assistant or ~/.luanti/mods/jd_vance_step_assistan
+~/.minetest/mods/jd_vance_step_assistant or ~/.luanti/mods/jd_vance_step_assistant
+
 ├── init.lua
 
 ├── LICENSE.txt
