@@ -30,3 +30,4 @@ Development was Startet at the 28.12.2026 in Germany
 
 ## WHY CAN GITHUB NOT SHOW YOU THE REAME CORRECTLY
 I HAVE CHANGED IT 20 TIMES IN 10 MINUTES AND IT CAN NOT SHOW YOU ANYTHING SO HOW IT IS STANDING IN THE README.MD!!!WHY?!
+There now 3 .png Pictures,you can see the differnt but i chasngedc nothing betwen these pictures on the file!1n is Editor,1 is Preview and 1 is what you see!
