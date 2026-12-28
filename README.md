@@ -27,3 +27,6 @@ In Parts of the init.lua Claude Sonnet 5.6 on High from Antropic was Used!
 
 ## Development
 Development was Startet at the 28.12.2026 in Germany
+
+## WHY CAN GITHUB NOT SHOW YOU THE REAME CORRECTLY
+I HAVE CHANGED IT 20 TIMES IN 10 MINUTES AND IT CAN NOT SHOW YOU ANYTHING SO HOW IT IS STANDING IN THE README.MD!!!WHY?!
